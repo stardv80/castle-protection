@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Castle Protection</string>
+
+    <string name="phase_deploy">Deploy: %1$s</string>
+    <string name="phase_battle">Turn %1$d: %2$s</string>
+    <string name="phase_over">%1$s wins!</string>
+    <string name="gold">Gold: %1$d</string>
+    <string name="palette_label">%1$s  (%2$dg)</string>
+
+    <string name="hint_deploy">Swipe a unit left onto your shaded hexes. Drag a placed unit back here to refund it.</string>
+    <string name="hint_battle">Tap or drag a unit. White hexes = move, red ring = attack.</string>
+    <string name="hint_over">Destroy the enemy castle to win.</string>
+    <string name="info_default">Tap a unit or a hex for details.</string>
+
+    <string name="btn_new_game">New</string>
+    <string name="btn_done_blue">Blue ready</string>
+    <string name="btn_done_red">Start battle</string>
+    <string name="btn_end_turn">End turn</string>
+    <string name="btn_play_again">Play again</string>
+</resources>

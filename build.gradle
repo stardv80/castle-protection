@@ -1,0 +1,23 @@
+// Top-level build file.
+// Android Gradle Plugin 4.1.x is the line that pairs with Gradle 6.5 - 6.8.x.
+// Compatibility table: https://developer.android.com/studio/releases/gradle-plugin#updating-gradle
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:4.1.3'
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

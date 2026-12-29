@@ -1,0 +1,12 @@
+<!-- Vector icons are drawn white and placed on a team-coloured disc.
+     VectorDrawable is native from API 21. Path syntax = SVG path data:
+     https://developer.android.com/guide/topics/graphics/vector-drawable-resources -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3,21V7h3v2h2V7h3v2h2V7h3v2h2V7h3v14h-7v-4a2,2 0,0 0,-4 0v4z" />
+</vector>

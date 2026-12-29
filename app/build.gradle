@@ -1,0 +1,32 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 28
+
+    defaultConfig {
+        applicationId "com.castleprotection.game"
+        minSdkVersion 21
+        targetSdkVersion 28
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    // Lets us use lambdas. Note: Java 8 *library* APIs (streams, List.sort,
+    // Collection.removeIf, Map.getOrDefault...) need API 24, so the code avoids them.
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // The game itself only uses the Android framework (android.app.Activity, Canvas,
+    // View drag & drop). JUnit (from Maven Central) is used for the plain-JVM rule tests.
+    testImplementation 'junit:junit:4.13.2'
+}

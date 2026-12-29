@@ -1,0 +1,10 @@
+<!-- Horse head (chess knight style, facing left) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7,21L17,21L17,19L15.5,19C15,15.5 16,13 17.5,11C19,9 18.5,6 16,4.5L15,2.5L13.8,4C11,4 8.5,5.5 7,8.5L4.5,12C4,13 4.8,14 5.8,13.8L9,12.5L10.5,13C9,15 8,17 8.5,19L7,19Z" />
+</vector>

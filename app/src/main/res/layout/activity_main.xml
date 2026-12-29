@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Landscape screen:  [ background (image / gif) ]
+                       [ hex board (fills the rest) | side panel ]
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- To use a GIF instead: put my_bg.gif in res/raw/ and add  app:gifSrc="@raw/my_bg" -->
+    <com.castleprotection.game.ui.AnimatedBackgroundView
+        android:id="@+id/background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:imageSrc="@drawable/bg_battlefield" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+
+        <com.castleprotection.game.ui.HexBoardView
+            android:id="@+id/board"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:layout_width="@dimen/panel_width"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/txtPhase"
+                style="@style/PanelTitle" />
+
+            <TextView
+                android:id="@+id/txtGold"
+                style="@style/PanelText"
+                android:textColor="@color/gold" />
+
+            <TextView
+                android:id="@+id/txtHint"
+                style="@style/PanelText.Small"
+                android:layout_marginBottom="6dp" />
+
+            <!-- Palette: every child with android:tag="<UnitType name>" is a drag source.
+                 The ScrollView itself is a drop target (drop a deployed unit here to refund it). -->
+            <ScrollView
+                android:id="@+id/paletteScroll"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1.2">
+
+                <LinearLayout
+                    android:id="@+id/palette"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout style="@style/PaletteItem" android:tag="FOOTMAN">
+                        <ImageView style="@style/PaletteIcon"
+                            android:contentDescription="@null" android:src="@drawable/ic_unit_footman" />
+                        <TextView style="@style/PaletteLabel" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/PaletteItem" android:tag="SPEARMAN">
+                        <ImageView style="@style/PaletteIcon"
+                            android:contentDescription="@null" android:src="@drawable/ic_unit_spearman" />
+                        <TextView style="@style/PaletteLabel" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/PaletteItem" android:tag="ARCHER">
+                        <ImageView style="@style/PaletteIcon"
+                            android:contentDescription="@null" android:src="@drawable/ic_unit_archer" />
+                        <TextView style="@style/PaletteLabel" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/PaletteItem" android:tag="CAVALRY">
+                        <ImageView style="@style/PaletteIcon"
+                            android:contentDescription="@null" android:src="@drawable/ic_unit_cavalry" />
+                        <TextView style="@style/PaletteLabel" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/PaletteItem" android:tag="CATAPULT">
+                        <ImageView style="@style/PaletteIcon"
+                            android:contentDescription="@null" android:src="@drawable/ic_unit_catapult" />
+                        <TextView style="@style/PaletteLabel" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txtInfo"
+                        style="@style/PanelText.Small"
+                        android:text="@string/info_default" />
+
+                    <TextView
+                        android:id="@+id/txtLog"
+                        style="@style/PanelText.Small"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/log_text" />
+                </LinearLayout>
+            </ScrollView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnNewGame"
+                    style="@style/PanelButton"
+                    android:layout_weight="0.8"
+                    android:text="@string/btn_new_game" />
+
+                <Button
+                    android:id="@+id/btnPrimary"
+                    style="@style/PanelButton"
+                    android:layout_weight="1.2"
+                    android:text="@string/btn_end_turn" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FFC107</color>
+    <color name="gold">#FFD54F</color>
+    <color name="panel_text">#EEEEEE</color>
+    <color name="log_text">#B0BEC5</color>
+    <color name="panel_bg">#B3101820</color>
+</resources>

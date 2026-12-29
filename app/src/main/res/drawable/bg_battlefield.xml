@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Placeholder background (dusk sky over dark earth).
+    To use a real picture: delete this file and add res/drawable-nodpi/bg_battlefield.png (or .jpg).
+    The name stays the same, so activity_main.xml needs no change.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="#FF3E2723"
+                android:endColor="#FF1B1B1B"
+                android:startColor="#FF263238" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.4"
+                android:centerY="0.45"
+                android:endColor="#00000000"
+                android:gradientRadius="900"
+                android:startColor="#33FFB74D"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>
